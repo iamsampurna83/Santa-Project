@@ -14,3 +14,19 @@
 .playlist .info { flex: 1; display: flex; flex-direction: column; }
 .playlist .info small { color: #f5e6d3; opacity: .8; }
 .playlist .play { color: #ffd76a; font-size: 1.1rem; }
+
+
+/* In-app player */
+.player { max-width: 620px; margin: 12px auto 20px; padding: 16px; display: flex; flex-direction: column; gap: 12px; text-align: center; }
+.player .now { color: #ffd76a; margin: 0; }
+.player-frame { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px; background: #000; }
+.player-controls { display: flex; justify-content: center; gap: 12px; }
+.playlist li { list-style: none; }
+.playlist .song {
+  width: 100%; display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 14px; border: 0;
+  background: rgba(255, 255, 255, .12); color: #fff; font: inherit; text-align: left; cursor: pointer;
+}
+.playlist .song:hover { background: rgba(255, 255, 255, .2); }
+.playlist .song.active { outline: 2px solid #ffd76a; }
+.playlist .song .info { flex: 1; display: flex; flex-direction: column; }
+.playlist .song .info small { color: #f5e6d3; opacity: .8; }
