@@ -31,6 +31,7 @@ export default function Playlist({ onBack }) {
 
       {song && (
         <div className="player card">
+          <button className="player-close" aria-label="Close player" title="Close" onClick={() => setCurrent(null)}>✕</button>
           <p className="now"><strong>{song.title}</strong> · {song.artist}</p>
           {song.vid ? (
             <iframe
