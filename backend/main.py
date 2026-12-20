@@ -164,7 +164,7 @@ async def send_letter(req: LetterReq, user: str = Depends(current_user)):
         f"\n{text}\n",
         encoding="utf-8",
     )
-    log.info("Letter saved to %s", path)
+    log.info("Letter saved to %s\nFrom: %s (%s)\n%s", path.name, name, user, text)
     return {"sent": True, "saved_to": path.name}
 
 
