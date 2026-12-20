@@ -133,7 +133,6 @@ export function Letter({ token, onBack }) {
       {sent ? (
         <div className="card letter-card">
           <p>🎅 Santa has received your letter, {name || "friend"}!</p>
-          <blockquote className="letter-text">{text}</blockquote>
           <div className="letter-actions">
             <button className="btn" onClick={edit}>Write another</button>
             <button className="btn" onClick={onBack}>Home</button>
