@@ -84,6 +84,7 @@ export function Letter({ token, onBack }) {
   const [sent, setSent] = useState(Boolean(saved));
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
+  const [popup, setPopup] = useState(false);
 
   const submit = async (e) => {
     e.preventDefault();
@@ -99,6 +100,7 @@ export function Letter({ token, onBack }) {
       if (!res.ok) throw new Error(body.detail || "Could not send your letter.");
       localStorage.setItem(LETTER_KEY, JSON.stringify(data));
       setSent(true);
+      setPopup(true);
     } catch (ex) {
       setErr(ex.message);
     } finally {
@@ -119,6 +121,15 @@ export function Letter({ token, onBack }) {
     <div className="page">
       <header className="top"><button className="link" onClick={onBack}>← Back</button><span>💌 Letter</span></header>
       <h1 className="title small">Letter to Santa</h1>
+      {popup && (
+        <div className="notice-backdrop" role="dialog" aria-modal="true">
+          <div className="notice-card">
+            <div className="notice-icon">🎅</div>
+            <p className="notice-text">Santa has received your letter{name.trim() ? `, ${name.trim()}` : ""}!</p>
+            <button className="btn" onClick={() => setPopup(false)}>OK</button>
+          </div>
+        </div>
+      )}
       {sent ? (
         <div className="card letter-card">
           <p>🎅 Santa has received your letter, {name || "friend"}!</p>
