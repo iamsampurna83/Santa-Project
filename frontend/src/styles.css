@@ -1,0 +1,65 @@
+* { box-sizing: border-box; margin: 0; }
+body {
+  font-family: "Poppins", sans-serif; color: #fff7ee; min-height: 100vh;
+  background: var(--santa-bg, radial-gradient(circle at 20% 0%, #b3122a 0%, #6d0c1e 45%, #0f3b2a 100%)) fixed;
+}
+.snow { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+.page, .center { position: relative; z-index: 1; }
+.page { max-width: 1050px; margin: 0 auto; padding: 16px 18px 40px; }
+.center { min-height: 100vh; display: grid; place-items: center; padding: 16px; }
+.muted { color: #f1d9c4; opacity: .85; font-size: .92rem; }
+.center-text { text-align: center; margin-bottom: 22px; }
+
+.card {
+  background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2);
+  backdrop-filter: blur(8px); border-radius: 18px; padding: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.25);
+}
+.login { width: min(400px, 100%); text-align: center; }
+.login h1 { font-family: "Mountains of Christmas", cursive; font-size: 2rem; margin: 6px 0 8px; color: #ffd76a; }
+.big { font-size: 3rem; }
+.login form { display: flex; flex-direction: column; gap: 12px; margin-top: 18px; }
+.phone { display: flex; align-items: center; background: #fff; border-radius: 12px; overflow: hidden; }
+.phone span { padding: 0 12px; color: #555; font-weight: 600; }
+input { font: inherit; border: 0; outline: 0; padding: 13px; width: 100%; background: #fff; color: #222; border-radius: 12px; }
+.phone input { border-radius: 0; }
+.otp { text-align: center; letter-spacing: .5em; font-size: 1.4rem; font-weight: 600; }
+.err { margin-top: 12px; color: #ffb4b4; font-size: .9rem; }
+
+.btn {
+  font: inherit; font-weight: 600; cursor: pointer; border: 0; border-radius: 12px; padding: 13px 22px;
+  background: linear-gradient(135deg, #ffd76a, #f0a500); color: #5a0d1a; transition: transform .15s, opacity .15s;
+}
+.btn:hover:not(:disabled) { transform: translateY(-2px); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.link { background: none; border: 0; color: #ffd76a; cursor: pointer; font: inherit; font-size: .9rem; }
+.link:disabled { opacity: .5; }
+
+.top { display: flex; justify-content: space-between; align-items: center; padding: 8px 0 14px; font-weight: 600; }
+.hero { text-align: center; padding: 36px 0 20px; }
+.title { font-family: "Mountains of Christmas", cursive; font-size: clamp(2.6rem, 9vw, 5rem); color: #ffd76a; text-shadow: 0 4px 20px rgba(0,0,0,.4); }
+.title.small { font-size: clamp(2rem, 7vw, 3.2rem); text-align: center; }
+.count { margin-top: 6px; font-size: 1.1rem; color: #d9ffe6; }
+.quote { margin: 26px auto; max-width: 640px; font-size: 1.25rem; line-height: 1.6; font-style: italic; animation: fade .8s; min-height: 110px; }
+.quote footer { margin-top: 10px; font-size: .95rem; font-style: normal; color: #ffd76a; }
+.big-btn { font-size: 1.1rem; padding: 15px 30px; animation: pulse 2s infinite; }
+
+.section { font-family: "Mountains of Christmas", cursive; font-size: 2rem; color: #ffd76a; margin: 38px 0 16px; text-align: center; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.wish { animation: rise .6s both; }
+.wish h3 { color: #ffd76a; margin-bottom: 8px; }
+.wish p, .gift p { line-height: 1.55; font-size: .95rem; }
+.qcard { font-style: italic; }
+.qcard small { display: block; margin-top: 10px; color: #ffd76a; font-style: normal; }
+.gifts { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.gift { text-align: center; padding: 14px 14px 20px; transition: transform .2s; }
+.gift:hover { transform: translateY(-6px) rotate(-.5deg); }
+.gift h3 { margin: 14px 0 6px; color: #ffd76a; }
+.img { aspect-ratio: 1; border-radius: 14px; overflow: hidden; background: rgba(0,0,0,.25); }
+.img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ph { display: none; width: 100%; height: 100%; align-items: center; justify-content: center; font-size: 5rem; }
+.foot { text-align: center; margin-top: 50px; opacity: .8; font-size: .9rem; }
+
+@keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes rise { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+@keyframes pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(255,215,106,.5); } 50% { box-shadow: 0 0 0 14px rgba(255,215,106,0); } }

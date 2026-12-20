@@ -1,0 +1,8 @@
+/* Background dropdown in the header, next to Log out */
+
+.top-right { display: flex; align-items: center; gap: 12px; }
+.bg-picker {
+  font: inherit; font-size: .85rem; cursor: pointer; padding: 6px 10px; border-radius: 10px; border: 1px solid rgba(255, 215, 106, .5);
+  background: rgba(255, 255, 255, .12); color: #ffd76a; outline: none;
+}
+.bg-picker option { color: #222; background: #fff; }

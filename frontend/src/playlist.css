@@ -1,0 +1,16 @@
+/* Styles for the Christmas playlist page */
+
+.playlist {
+  list-style: none; margin: 16px auto; padding: 0 16px; max-width: 520px;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.playlist a {
+  display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 14px;
+  background: rgba(255, 255, 255, .12); color: #fff; text-decoration: none;
+  transition: transform .15s, background .15s;
+}
+.playlist a:hover { transform: translateX(4px); background: rgba(255, 255, 255, .2); }
+.playlist .num { color: #ffd76a; font-weight: 700; width: 24px; text-align: center; }
+.playlist .info { flex: 1; display: flex; flex-direction: column; }
+.playlist .info small { color: #f5e6d3; opacity: .8; }
+.playlist .play { color: #ffd76a; font-size: 1.1rem; }
