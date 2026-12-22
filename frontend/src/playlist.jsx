@@ -5,16 +5,6 @@ import "./playlist.css";
 // Put the ID in `vid`. Songs without an ID show a YouTube search link instead.
 const CAROLS = [
   { title: "Carol of the Bells", artist: "Traditional", vid: "FSCo5dZ42v8" },
-  { title: "Jingle Bells", artist: "Classic", vid: "" },
-  { title: "Silent Night", artist: "Classic", vid: "" },
-  { title: "All I Want for Christmas Is You", artist: "Mariah Carey", vid: "" },
-  { title: "Last Christmas", artist: "Wham!", vid: "" },
-  { title: "White Christmas", artist: "Bing Crosby", vid: "" },
-  { title: "Rudolph the Red-Nosed Reindeer", artist: "Classic", vid: "" },
-  { title: "Deck the Halls", artist: "Classic", vid: "" },
-  { title: "We Wish You a Merry Christmas", artist: "Classic", vid: "" },
-  { title: "O Holy Night", artist: "Classic", vid: "" },
-  { title: "Feliz Navidad", artist: "José Feliciano", vid: "" },
 ];
 
 const searchUrl = (c) =>
@@ -30,7 +20,7 @@ export default function Playlist({ onBack }) {
       <h1 className="title small">Christmas Playlist</h1>
 
       {song && (
-        <div className="player card">
+        <div className="player card"> 
           <button className="player-close" aria-label="Close player" title="Close" onClick={() => setCurrent(null)}>✕</button>
           <p className="now"><strong>{song.title}</strong> · {song.artist}</p>
           {song.vid ? (
