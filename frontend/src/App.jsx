@@ -75,7 +75,7 @@ function Login({ onLogin }) {
       <div className="card login">
         <div className="big">🎅</div>
         <h1>Santa's Secret Room</h1>
-        <p className="muted">Only invited guests can enter. Enter your mobile number and password.</p>
+        <p className="muted">Gift from a elder brother</p>
         <form onSubmit={login}>
           <div className="phone"><span>+91</span>
             <input inputMode="numeric" maxLength={10} placeholder="Mobile number" value={mobile} autoFocus
