@@ -35,14 +35,10 @@ export default function Playlist({ onBack }) {
           ) : (
             <p className="muted">Video link not added yet. <a href={searchUrl(song)} target="_blank" rel="noopener noreferrer">Search on YouTube</a></p>
           )}
-          <div className="player-controls">
-            <button className="btn" onClick={() => setCurrent(current - 1)} disabled={current === 0}>⏮ Previous</button>
-            <button className="btn" onClick={() => setCurrent(current + 1)} disabled={current === CAROLS.length - 1}>Next ⏭</button>
-          </div>
         </div>
       )}
 
-      <p className="muted center-text">{song ? "Tap another song to change." : "Tap a song to play it."}</p>
+      {!song && <p className="muted center-text">Tap a song to play it.</p>}
       <ol className="playlist">
         {CAROLS.map((c, i) => (
           <li key={c.title}>
