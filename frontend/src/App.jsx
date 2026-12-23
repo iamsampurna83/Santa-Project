@@ -86,6 +86,7 @@ function Login({ onLogin }) {
           <button className="btn" disabled={busy || mobile.length !== 10 || !password}>{busy ? "Checking…" : "Enter"}</button>
         </form>
         {err && <p className="err">{err}</p>}
+        <p className="muted login-note"><b>Note:</b> Password is on your table, write it on a paper.</p>
       </div>
     </div>
   );

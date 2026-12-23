@@ -41,7 +41,6 @@ export default function Notice({ onClose }) {
           <SorryCartoon />
         )}
         <p className="notice-text">Please don't reveal the names otherwise we will not enjoy the game.</p>
-        <p className="notice-text">Password is on your table, write it on a paper.</p>
         <p className="notice-sign">— vvdn Technologies</p>
         <button className="btn" onClick={onClose}>see inside if u know more</button>
       </div>
