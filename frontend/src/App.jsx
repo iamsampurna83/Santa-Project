@@ -157,7 +157,7 @@ function Gifts({ onBack }) {
               <img src={g.image} alt={g.name} onError={(e) => { e.currentTarget.style.display = "none"; e.currentTarget.nextSibling.style.display = "flex"; }} />
               <div className="ph">{g.emoji}</div>
             </div>
-            <h3>{g.name}</h3><p>{g.desc}</p>
+            <h3>{g.name}</h3>
           </div>
         ))}
       </div>
